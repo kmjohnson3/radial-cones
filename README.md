@@ -2,6 +2,14 @@ This repository contains source code to generate the radial-cones trajectory des
 
 There are two sets of code.
 
+## Python plots
+
+The Python radial-cone script saves gradient, slew-rate, k-space, image, loss,
+and frequency-spectrum PNGs using the supplied output-name prefix. Time axes
+are displayed in milliseconds; FOV-normalized k-space is shown in FOV units.
+The three midpoint image slices share a grayscale range within each figure.
+Frequency-spectrum zooms mark the selected scanner's bands.
+
 # Generation Code #
 This matlab based code will generate the base cone trajectory.  See Generation/radial_cones_example.m
 
